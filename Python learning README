@@ -1,0 +1,44 @@
+# Python Internship Practice
+
+## About This Repository
+This repository contains my Python learning journey, practice programs, and concepts covered during my learning.
+
+## Learning Modules
+
+### Module 1 – Python Basics
+- Introduction to Python
+- Python Interpreter
+- Comments
+- Indentation
+
+### Module 2 – Variables and Data Types
+- Variables
+- Variable Naming Rules
+- Multiple Variable Assignment
+- Data Types
+- Type Checking
+- Type Conversion
+- User Input
+- Type Casting
+
+### Module 3 – Operators in Python
+- Arithmetic Operators
+- Assignment Operators
+- Comparison Operators
+- Logical Operators
+- Identity Operators
+- Membership Operators
+- Bitwise Operators
+- Operator Precedence
+
+### Module 4 – Conditional Statements
+- Introduction to Conditional Statements
+- If Statement
+
+## Tools Used
+- Python
+- Visual Studio Code
+- GitHub
+
+## Goal
+To improve my Python programming skills through continuous learning and practical exercises.
