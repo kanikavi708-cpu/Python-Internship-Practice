@@ -1,0 +1,26 @@
+# 8. KEYWORD ARGUMENTS
+
+# Basic Keyword Arguments
+def student(name, age):
+    print("Name:", name)
+    print("Age:", age)
+
+student(name="Kani", age=20)
+
+
+# Changing Argument Order
+def details(name, age, department):
+    print("Name:", name)
+    print("Age:", age)
+    print("Department:", department)
+
+details(department="CSE", age=20, name="Kani")
+
+
+# Positional and Keyword Arguments
+def employee(name, salary, department):
+    print("Name:", name)
+    print("Salary:", salary)
+    print("Department:", department)
+
+employee("Kani", salary=20000, department="IT")
